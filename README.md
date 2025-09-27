@@ -4,7 +4,7 @@
 This project is a **Movie Recommendation System** built using **Python** and **Streamlit**.  
 It allows users to get **Hollywood and Bollywood movie recommendations** based on selected movies, genres, and other features.
 
----
+
 
 ## Features
 - Recommend similar movies based on a selected movie.
@@ -12,7 +12,7 @@ It allows users to get **Hollywood and Bollywood movie recommendations** based o
 - User-friendly web interface using **Streamlit**.
 - Easily extensible for more movies, genres, or custom datasets.
 
----
+
 
 ## Technologies Used
 - **Python**
@@ -21,21 +21,7 @@ It allows users to get **Hollywood and Bollywood movie recommendations** based o
 - **Scikit-learn** for similarity computations
 - **CSV datasets** for movies and credits
 
----
 
-## Project Structure
-Movie-Recommendation-System/
-│
-├── app.py # Main Streamlit app
-├── Hollywood dataset CSV # Hollywood movies data
-├── Bollywood dataset CSV # Bollywood movies data
-├── similarity.pkl # Pickle file for similarity matrix (ignored in Git)
-├── similarity2.pkl # Pickle file (ignored in Git)
-├── requirements.txt # Python dependencies
-└── README.md # Project documentation
-
-
----
 
 ## Installation
 1. Clone the repository:
